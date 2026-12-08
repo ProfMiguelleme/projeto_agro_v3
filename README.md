@@ -1,10 +1,17 @@
-# 🌾 AgroTech Connect
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A2540,100:00C2A8&height=150&section=header&text=AgroTech%20Connect&fontSize=36&fontColor=ffffff&fontAlignY=42" alt="AgroTech Connect" width="100%">
+</p>
 
-[![Node.js](https://img.shields.io/badge/Node.js-20+-green)](https://nodejs.org/)
-[![React](https://img.shields.io/badge/React-19-blue)](https://react.dev/)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Docker-blue)](https://www.postgresql.org/)
+<p align="center">Plataforma full-stack que conecta produtores rurais a startups de tecnologia agrícola (drones, sensores IoT, análise de dados e agricultura de precisão).</p>
 
-Plataforma full-stack que conecta produtores rurais a startups de tecnologia agrícola (drones, sensores IoT, análise de dados e agricultura de precisão), com CRUD completo, PostgreSQL em Docker e interface React.
+<p align="center">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+</p>
 
 ## 🎯 Objetivos
 
@@ -14,11 +21,11 @@ Plataforma full-stack que conecta produtores rurais a startups de tecnologia agr
 
 ## ✨ Funcionalidades
 
-- CRUD completo de startups (cadastrar, listar, editar e excluir)
-- Categorização por especialidade (Drones, Sensores, IoT etc.)
-- Banco PostgreSQL em Docker com dados persistentes, migrations e seeds (Knex)
-- Interface React responsiva, com formulário, grade de cards e modal de edição
-- API REST em Express com tratamento de erros e CORS
+- ✅ CRUD completo de startups (cadastrar, listar, editar e excluir)
+- 🏷️ Categorização por especialidade (Drones, Sensores, IoT etc.)
+- 🗄️ Banco PostgreSQL em Docker com dados persistentes, migrations e seeds (Knex)
+- 📱 Interface React responsiva, com formulário, grade de cards e modal de edição
+- 🔌 API REST em Express com tratamento de erros e CORS
 
 ## 🚀 Tecnologias
 
@@ -116,4 +123,18 @@ fetch('http://localhost:3000/startups', {
 
 ## 👤 Autor
 
-Prof. Miguelleme - [GitHub](https://github.com/ProfMiguelleme)
+**Prof. Miguelleme** - Professor e consultor em Inteligência de Negócio
+
+<p>
+  <a href="https://www.linkedin.com/in/miguelleme"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:Miguel.a.leme@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
+  <a href="https://github.com/ProfMiguelleme"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
+</p>
+
+## 📄 Licença
+
+Distribuído sob a licença MIT. Veja o arquivo [LICENSE](LICENSE).
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A2540,100:00C2A8&height=90&section=footer" alt="" width="100%">
+</p>
